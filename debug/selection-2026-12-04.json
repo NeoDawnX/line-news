@@ -1,13 +1,13 @@
 {
-  "macro": "c7f482c1cfed",
-  "business": "b920ccc72679",
-  "health": "07845b9d2352",
+  "macro": "8ecb63119f2d",
+  "business": "77407774c802",
+  "health": "745b25b47234",
   "deep": [
-    "27013ee30fa1",
-    "e320273d07e8",
-    "386f9e1a0080"
+    "68bf163bbab6",
+    "d7c31a933606",
+    "f199246e9990"
   ],
-  "reason": "macro:AIバブル調整とエヌビディア向け金融の縮小は市場構造理解の好材料。business:PwCの人月請求批判は専門サービス業の収益構造を問う好例。health:病院赤字基調は診療報酬制度の構造的課題。deep:欧州Prelude/オープンモデルの遅れ/中国MiniMaxでAI覇権の競争構造と地政学を一本に束ねた。",
+  "reason": "macroはFOMC利上げが唯一の候補で金融政策の構造を学べる。businessはIPO銘柄のAI資金フローを解説する記事を選定。healthは介護報酬の物価反映という制度設計の話題を優先。深掘りはAI推論効率化の2記事と生成AI知的負債論を束ね、business記事のAI相場論と接続する構成にした。",
   "concept": "株価指数と時価総額加重 — 日経平均と TOPIX の違い",
   "deepTheme": "テック"
 }
